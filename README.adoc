@@ -22,6 +22,9 @@ MirroImmich needs to be run on a Mac with access to the Photos library. All phot
 If you find Mirror Immich useful, please consider supporting it on https://github.com/sponsors/flowlogix[GitHub Sponsors] as it will help dedicate more time to it and add more features.
 
 == News
+* Dec 21, 2026: Syncing albums with Immich is now several times faster. See https://github.com/flowlogix/mirror-immich/issues/22[Issue #22] for details.
+* Dec 21, 2026: Photo extraction and album creation now run in the background, with a progress bar and the ability to cancel. Results table is updated in real time as photos are extracted. See https://github.com/flowlogix/mirror-immich/issues/21[Issue #21] for details.
+* Dec 21, 2026: Fixed album creation and favorites with Immich 3.4 or later, which were not working due to a change in how Immich looks up folders. Compatibility with earlier versions of Immich is retained. See https://github.com/flowlogix/mirror-immich/issues/20[Issue #20] for details.
 * Dec 18, 2026: MirrorImmich now fully supports Immich 4.0, and no longer uses any deprecated Immich APIs. Compatibility with Immich 2.x is retained. Immich 3.0 and 3.1 are no longer supported, please upgrade to Immich 3.2 or later.
 * Aug 15, 2026: We continue to improve MirrorImmich. We added ease of use and error handling improvements.
 * Jul 5, 2026: MirrorImmich now fully supports Immich 3.x or later, as well as retaining compatibility with earlier versions of Immich
@@ -44,6 +47,12 @@ IMMICH_API_KEY=<my_immich_api_key>
 
 # Optional: set batch size for processing photos (default is 1000)
 # PHOTOS_BATCH_SIZE=1000
+
+# Optional: set number of concurrent requests to Immich when syncing albums (default is 4)
+# IMMICH_PARALLEL_REQUESTS=4
+
+# Optional: set number of Immich folders cached while syncing albums (default is 500)
+# IMMICH_FOLDER_CACHE_SIZE=500
 
 # Override default photos library location and names if needed
 # PICTURES_DIRECTORY=${HOME}/Pictures
