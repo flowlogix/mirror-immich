@@ -59,6 +59,9 @@ IMMICH_API_KEY=<my_immich_api_key>
 # PHOTOS_LIBRARY_NAME=Photos Library
 # EXTRACTED_PHOTOS_NAME=extracted-photos
 
+# Optional: do not sync photos that have any of these Apple Photos keywords (comma separated, default is none)
+# PHOTOS_EXCLUDE_KEYWORDS=private
+
 # Optional: set maximum memory heap size (default is 512m)
 # MAX_HEAP_SIZE=2g
 ----
